@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sergi\\source\\repos\\DeterminantTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\determinanttest\\determinanttest\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\determinanttest\\determinanttest\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\DeterminantTest\\DeterminantTest\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DeterminantTest\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\DeterminantTest\\DeterminantTest\\MainWindow.xaml",
+              "RelativeToolTip": "DeterminantTest\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-18T12:10:16.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\DeterminantTest\\DeterminantTest\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DeterminantTest\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\DeterminantTest\\DeterminantTest\\MainWindow.xaml.cs",
+              "RelativeToolTip": "DeterminantTest\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAADwv0sAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T12:10:16.423Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
