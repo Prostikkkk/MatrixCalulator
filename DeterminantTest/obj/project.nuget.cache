@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "3htjyQk7/o8=",
+  "dgSpecHash": "jDXTA760LwQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\sergi\\source\\repos\\DeterminantTest\\DeterminantTest\\DeterminantTest.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\DeterminantTest.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sergi\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.9\\microsoft.extensions.dependencyinjection.9.0.9.nupkg.sha512",
+    "C:\\Users\\sergi\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512"
+  ],
   "logs": []
 }

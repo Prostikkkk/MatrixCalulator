@@ -1,4 +1,8 @@
-﻿using System.Text;
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
@@ -9,19 +13,19 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace DeterminantTest
+namespace DeterminantTest.MVVM.View
 {
     /// <summary>
-    /// Interaction logic for MainWindow.xaml
+    /// Interaction logic for HomeView.xaml
     /// </summary>
-    public partial class MainWindow : Window
+    public partial class HomeView : UserControl
     {
-        private int matrixSize;
-        private Grid matrixGrid;
-        public MainWindow()
+        public HomeView()
         {
             InitializeComponent();
         }
+        private int matrixSize;
+        private Grid matrixGrid;
 
         private void MatrixCreateButton(object sender, RoutedEventArgs e)
         {
@@ -35,7 +39,7 @@ namespace DeterminantTest
             if (matrixSize > 9)
             {
                 MessageBox.Show("Too hight matrix size");
-                
+
                 return;
             }
             MatrixContainer.Children.Clear();
@@ -71,7 +75,7 @@ namespace DeterminantTest
         }
 
         private void ClickCalculateButton(object sender, RoutedEventArgs e)
-        {   
+        {
             double[,] matrix = new double[matrixSize, matrixSize];
             if (matrixSize == 0)
             {

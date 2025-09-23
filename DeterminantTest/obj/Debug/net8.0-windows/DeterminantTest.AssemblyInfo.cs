@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DeterminantTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a7257129c434f56dbffedcf93a59371ada966ce")]
 [assembly: System.Reflection.AssemblyProductAttribute("DeterminantTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DeterminantTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
