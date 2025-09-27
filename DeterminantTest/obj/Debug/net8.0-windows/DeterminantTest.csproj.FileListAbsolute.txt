@@ -49,3 +49,5 @@ C:\Users\sergi\Source\Repos\MatrixCalulator\DeterminantTest\bin\Debug\net8.0-win
 C:\Users\sergi\Source\Repos\MatrixCalulator\DeterminantTest\obj\Debug\net8.0-windows\DeterminantTest.csproj.AssemblyReference.cache
 C:\Users\sergi\Source\Repos\MatrixCalulator\DeterminantTest\obj\Debug\net8.0-windows\App.baml
 C:\Users\sergi\Source\Repos\MatrixCalulator\DeterminantTest\obj\Debug\net8.0-windows\Determin.09A2EE43.Up2Date
+C:\Users\sergi\source\repos\MatrixCalulator\DeterminantTest\bin\Debug\net8.0-windows\MathNet.Numerics.dll
+C:\Users\sergi\source\repos\MatrixCalulator\DeterminantTest\bin\Debug\net8.0-windows\NCalc.dll

@@ -7,9 +7,12 @@
         mc:Ignorable="d"
         Title="Determinant Kalkulator" Height="450" Width="800">
     <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="/image/background.png"></ImageBrush>
+        </Grid.Background>
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width="15*"></ColumnDefinition>
-            <ColumnDefinition Width="85*"></ColumnDefinition>
+            <ColumnDefinition Width="20*"></ColumnDefinition>
+            <ColumnDefinition Width="80*"></ColumnDefinition>
         </Grid.ColumnDefinitions>
         <Grid.RowDefinitions>
             <RowDefinition Height="5*"></RowDefinition>
@@ -17,8 +20,10 @@
         </Grid.RowDefinitions>
 
         <StackPanel Grid.Row="1">
-            <Button Content="Matrix" Command="{Binding Path = .NavigateToHomeCommand}"></Button>
-            <Button Content="Linear Eq" Command="{Binding Path= .NavigateToSettingsCommand}"></Button>
+            <Button Content="Matrix" Command="{Binding Path = .NavigateToHomeCommand}" Background="#75F0F0FF" 
+                    Foreground="#2E0854" BorderThickness="1" Height="40" FontSize="20"></Button>
+            <Button Content="Linear Eq" Command="{Binding Path= .NavigateToSettingsCommand}" Background="#75F0F0FF" 
+                    Foreground="#2E0854" BorderThickness="1" Height="40" FontSize="20"></Button>
         </StackPanel>
         <ContentControl Grid.Column="1" Grid.Row="1" Content="{Binding Path = .Navigation.CurrentView}"></ContentControl>
 

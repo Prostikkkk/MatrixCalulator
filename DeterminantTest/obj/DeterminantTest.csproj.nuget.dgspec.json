@@ -11,7 +11,7 @@
         "projectName": "DeterminantTest",
         "projectPath": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\DeterminantTest.csproj",
         "packagesPath": "C:\\Users\\sergi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\obj\\",
+        "outputPath": "C:\\Users\\sergi\\Source\\Repos\\MatrixCalulator\\DeterminantTest\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -50,9 +50,17 @@
         "net8.0-windows7.0": {
           "targetAlias": "net8.0-windows",
           "dependencies": {
+            "MathNet.Numerics": {
+              "target": "Package",
+              "version": "[5.0.0, )"
+            },
             "Microsoft.Extensions.DependencyInjection": {
               "target": "Package",
               "version": "[9.0.9, )"
+            },
+            "ncalc": {
+              "target": "Package",
+              "version": "[1.3.8, )"
             }
           },
           "imports": [

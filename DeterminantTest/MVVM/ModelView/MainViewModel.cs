@@ -25,6 +25,8 @@ namespace DeterminantTest.MVVM.ModelView
 
         public  RelayCommand NavigateToHomeCommand{ get; set; }
         public RelayCommand NavigateToSettingsCommand {  get; set; }
+
+        
         public MainViewModel(INavigationService navService)
         {
             Navigation = navService;

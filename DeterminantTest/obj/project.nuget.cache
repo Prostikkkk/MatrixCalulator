@@ -1,11 +1,26 @@
 {
   "version": 2,
-  "dgSpecHash": "jDXTA760LwQ=",
+  "dgSpecHash": "K1F0qmw360E=",
   "success": true,
   "projectFilePath": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\DeterminantTest.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\sergi\\.nuget\\packages\\mathnet.numerics\\5.0.0\\mathnet.numerics.5.0.0.nupkg.sha512",
     "C:\\Users\\sergi\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.9\\microsoft.extensions.dependencyinjection.9.0.9.nupkg.sha512",
-    "C:\\Users\\sergi\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512"
+    "C:\\Users\\sergi\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\sergi\\.nuget\\packages\\ncalc\\1.3.8\\ncalc.1.3.8.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'ncalc 1.3.8' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net8.0-windows7.0'. This package may not be fully compatible with your project.",
+      "projectPath": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\DeterminantTest.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\DeterminantTest.csproj",
+      "libraryId": "ncalc",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    }
+  ]
 }

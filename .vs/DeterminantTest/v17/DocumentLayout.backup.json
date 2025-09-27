@@ -1,14 +1,66 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\sergi\\source\\repos\\DeterminantTest\\",
+  "WorkspaceRootPath": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\determinanttest\\determinanttest\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\mvvm\\modelview\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\mvvm\\modelview\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\determinanttest\\determinanttest\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\mvvm\\modelview\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\mvvm\\modelview\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\mvvm\\modelview\\settingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\mvvm\\modelview\\settingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\mvvm\\view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\mvvm\\view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\mvvm\\view\\settingsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\mvvm\\view\\settingsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\mvvm\\view\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\mvvm\\view\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\mvvm\\view\\homeview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\mvvm\\view\\homeview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\mvvm\\view\\settingsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\mvvm\\view\\settingsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\mvvm\\view\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\mvvm\\view\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\core\\viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\core\\viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\core\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\core\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\core\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\core\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|c:\\users\\sergi\\source\\repos\\matrixcalulator\\determinanttest\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A4E23D8E-49EB-4FB7-A7FB-2BC3F6DD4BC5}|DeterminantTest\\DeterminantTest.csproj|solutionrelative:determinanttest\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,31 +70,191 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 14,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
+              "Title": "SettingsView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\View\\SettingsView.xaml.cs",
+              "RelativeDocumentMoniker": "DeterminantTest\\MVVM\\View\\SettingsView.xaml.cs",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\View\\SettingsView.xaml.cs",
+              "RelativeToolTip": "DeterminantTest\\MVVM\\View\\SettingsView.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwv1UAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T19:05:26.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\View\\HomeView.xaml.cs",
+              "RelativeDocumentMoniker": "DeterminantTest\\MVVM\\View\\HomeView.xaml.cs",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\View\\HomeView.xaml.cs",
+              "RelativeToolTip": "DeterminantTest\\MVVM\\View\\HomeView.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T21:47:15.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\View\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DeterminantTest\\MVVM\\View\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\View\\MainWindow.xaml.cs",
+              "RelativeToolTip": "DeterminantTest\\MVVM\\View\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T21:46:36.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\DeterminantTest\\DeterminantTest\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "DeterminantTest\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\sergi\\source\\repos\\DeterminantTest\\DeterminantTest\\MainWindow.xaml",
-              "RelativeToolTip": "DeterminantTest\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\View\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DeterminantTest\\MVVM\\View\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\View\\MainWindow.xaml",
+              "RelativeToolTip": "DeterminantTest\\MVVM\\View\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-18T12:10:16.943Z",
+              "WhenOpened": "2025-09-23T11:45:24.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\Core\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "DeterminantTest\\Core\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\Core\\RelayCommand.cs",
+              "RelativeToolTip": "DeterminantTest\\Core\\RelayCommand.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T10:58:46.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ObservableObject.cs",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\Core\\ObservableObject.cs",
+              "RelativeDocumentMoniker": "DeterminantTest\\Core\\ObservableObject.cs",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\Core\\ObservableObject.cs",
+              "RelativeToolTip": "DeterminantTest\\Core\\ObservableObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T10:51:06.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\Core\\ViewModel.cs",
+              "RelativeDocumentMoniker": "DeterminantTest\\Core\\ViewModel.cs",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\Core\\ViewModel.cs",
+              "RelativeToolTip": "DeterminantTest\\Core\\ViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T10:50:18.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NavigationService.cs",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\Services\\NavigationService.cs",
+              "RelativeDocumentMoniker": "DeterminantTest\\Services\\NavigationService.cs",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\Services\\NavigationService.cs",
+              "RelativeToolTip": "DeterminantTest\\Services\\NavigationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T10:48:47.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\App.xaml.cs",
+              "RelativeDocumentMoniker": "DeterminantTest\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\App.xaml.cs",
+              "RelativeToolTip": "DeterminantTest\\App.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:54:39.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\App.xaml",
+              "RelativeDocumentMoniker": "DeterminantTest\\App.xaml",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\App.xaml",
+              "RelativeToolTip": "DeterminantTest\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-22T19:40:14.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SettingsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\ModelView\\SettingsViewModel.cs",
+              "RelativeDocumentMoniker": "DeterminantTest\\MVVM\\ModelView\\SettingsViewModel.cs",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\ModelView\\SettingsViewModel.cs",
+              "RelativeToolTip": "DeterminantTest\\MVVM\\ModelView\\SettingsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:39:32.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SettingsView.xaml",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\View\\SettingsView.xaml",
+              "RelativeDocumentMoniker": "DeterminantTest\\MVVM\\View\\SettingsView.xaml",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\View\\SettingsView.xaml",
+              "RelativeToolTip": "DeterminantTest\\MVVM\\View\\SettingsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-22T19:39:14.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\ModelView\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "DeterminantTest\\MVVM\\ModelView\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\ModelView\\HomeViewModel.cs",
+              "RelativeToolTip": "DeterminantTest\\MVVM\\ModelView\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:37:58.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeView.xaml",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\View\\HomeView.xaml",
+              "RelativeDocumentMoniker": "DeterminantTest\\MVVM\\View\\HomeView.xaml",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\View\\HomeView.xaml",
+              "RelativeToolTip": "DeterminantTest\\MVVM\\View\\HomeView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-22T19:36:11.853Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\DeterminantTest\\DeterminantTest\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "DeterminantTest\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\sergi\\source\\repos\\DeterminantTest\\DeterminantTest\\MainWindow.xaml.cs",
-              "RelativeToolTip": "DeterminantTest\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAADwv0sAAAAfAAAAAAAAAA==",
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\ModelView\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "DeterminantTest\\MVVM\\ModelView\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\sergi\\source\\repos\\MatrixCalulator\\DeterminantTest\\MVVM\\ModelView\\MainViewModel.cs",
+              "RelativeToolTip": "DeterminantTest\\MVVM\\ModelView\\MainViewModel.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB0AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T12:10:16.423Z",
+              "WhenOpened": "2025-09-22T19:34:57.121Z",
               "EditorCaption": ""
             }
           ]
